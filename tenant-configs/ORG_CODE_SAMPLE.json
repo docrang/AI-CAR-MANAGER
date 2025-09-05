@@ -1,0 +1,22 @@
+{
+  "org_code": "SEOUL-OPS",
+  "org_name": "서울시 ○○과 차량관리",
+  "branding": {
+    "logo_url": "/logos/seoul_ops.png",
+    "primary_color": "#1e40af"
+  },
+  "auth": {
+    "require_approval": true,
+    "allowed_email_domain": "seoul.go.kr"
+  },
+  "features": {
+    "notifications": {
+      "in_app": true,
+      "email": false,
+      "sms": false
+    },
+    "recurring": true,
+    "delegated_booking": true,
+    "policy_default": "DENY"
+  }
+}

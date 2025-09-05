@@ -1,0 +1,77 @@
+{
+  "org_code": "CRMS_TJ",
+  "org_name": "대전전파관리소 차량관리",
+  "branding": {
+    "logo_url": "/logos/default.png",
+    "primary_color": "#1e3a8a"
+  },
+  "entrypoint": {
+    "external_url": "https://www.crms.go.kr/lay1/bbs/S1T261C262/G/60/list.do",
+    "app_path": "/o/CRMS_TJ"
+  },
+  "auth": {
+    "require_approval": true,
+    "allowed_email_domain": "korea.kr"
+  },
+  "features": {
+    "notifications": {
+      "in_app": true,
+      "email": false,
+      "sms": false
+    },
+    "recurring": true,
+    "delegated_booking": true,
+    "policy_default": "DENY"
+  },
+  "seed": {
+    "admins": [
+      {
+        "name": "송병진",
+        "department": "전파이용안전과",
+        "phone_mobile": "010-2703-2917",
+        "phone_desk": null,
+        "email": "docrang@korea.kr"
+      },
+      {
+        "name": "김민재",
+        "department": "운영지원과",
+        "phone_mobile": "010-8438-2515",
+        "phone_desk": null,
+        "email": "minjae159@korea.kr"
+      },
+      {
+        "name": "손영진",
+        "department": "운영지원과",
+        "phone_mobile": "010-7932-1714",
+        "phone_desk": null,
+        "email": "syj18@korea.kr"
+      }
+    ],
+    "vehicles": [
+      {
+        "plate4": "1377",
+        "nickname": "비축차량",
+        "type": "E-County",
+        "notes": null
+      },
+      {
+        "plate4": "4453",
+        "nickname": "공용차량",
+        "type": "k5",
+        "notes": null
+      },
+      {
+        "plate4": "8840",
+        "nickname": "공용차량",
+        "type": "카니발",
+        "notes": null
+      },
+      {
+        "plate4": "8740",
+        "nickname": "공용차량",
+        "type": "소렌토",
+        "notes": null
+      }
+    ]
+  }
+}
